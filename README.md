@@ -1,4 +1,4 @@
-# Lantern Studio Games website
+# Lantern Studio website
 
 Static site published with GitHub Pages at https://lanternstudiogames.github.io
 
