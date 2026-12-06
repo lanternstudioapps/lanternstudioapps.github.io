@@ -1,6 +1,6 @@
 # Lantern Studio website
 
-Static site published with GitHub Pages at https://lanternstudiogames.github.io
+Static site published with GitHub Pages at https://lanternstudio.app
 
 - `/` studio home
 - `/flaskade/` Flaskade page, `/flaskade/privacy/` its privacy policy
