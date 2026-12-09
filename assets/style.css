@@ -25,7 +25,7 @@ header.site .wrap { display: flex; align-items: center; justify-content: space-b
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand b { font-weight: inherit; }
 .brand span { color: var(--accent); }
-.brand-logo { width: 20px; height: 42px; display: block; }
+.brand-logo { width: 34px; height: 34px; display: block; border-radius: 9px; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 4px 14px rgba(255,176,77,.18); }
 nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-weight: 600; }
 nav a:hover { color: var(--text); }
 .hero { text-align: center; padding: 48px 0 32px; }
