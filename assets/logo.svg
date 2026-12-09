@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="353" viewBox="346 187 332 706"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11434d"/><stop offset="1" stop-color="#071f26"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb04d" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb04d" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9962e"/><stop offset="0.5" stop-color="#ffd978"/><stop offset="1" stop-color="#d08a2a"/></linearGradient>
+<radialGradient id="glass" cx="0.5" cy="0.55" r="0.6"><stop offset="0" stop-color="#fff0c2"/><stop offset="0.5" stop-color="#ffab4a"/><stop offset="1" stop-color="#d4572a"/></radialGradient>
+<mask id="cres"><rect width="1024" height="1024" fill="white"/><circle cx="512" cy="112" r="40" fill="black"/></mask>
+<mask id="moon"><rect width="1024" height="1024" fill="white"/><circle cx="282" cy="218" r="74" fill="black"/></mask>
+<clipPath id="round"><rect width="1024" height="1024" rx="224"/></clipPath></defs><g transform="translate(0 75)"><g>
+<circle cx="512" cy="160" r="30" fill="none" stroke="url(#gold)" stroke-width="16"/><rect x="505" y="186" width="14" height="20" fill="url(#gold)"/>
+<path d="M436 330 C436 268 482 240 512 200 C542 240 588 268 588 330 Z" fill="url(#gold)"/>
+<rect x="390" y="324" width="244" height="32" rx="14" fill="url(#gold)"/>
+<path d="M398 356 H626 L660 470 L594 700 H430 L364 470 Z" fill="url(#glass)"/>
+<g fill="none" stroke="url(#gold)" stroke-width="16" stroke-linejoin="round">
+  <path d="M398 356 H626 L660 470 L594 700 H430 L364 470 Z"/>
+  <path d="M364 470 H660 M462 356 L444 470 L476 700 M562 356 L580 470 L548 700"/>
+</g>
+<g fill="#fff7dc"><rect x="474" y="547" width="76" height="76" rx="4"/><rect x="474" y="547" width="76" height="76" rx="4" transform="rotate(45 512 585)"/></g>
+<circle cx="512" cy="585" r="16" fill="#ffab4a"/>
+<path d="M420 410 Q512 380 604 410" fill="none" stroke="#fff7dc" stroke-width="6" opacity="0.5"/>
+<rect x="410" y="696" width="204" height="28" rx="12" fill="url(#gold)"/>
+<path d="M440 724 H584 L544 778 H480 Z" fill="url(#gold)"/>
+<circle cx="512" cy="794" r="14" fill="url(#gold)"/>
+</g></g></svg>

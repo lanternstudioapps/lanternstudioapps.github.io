@@ -22,7 +22,10 @@ a { color: var(--accent); }
 header.site { padding: 22px 0; }
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .brand { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand b { font-weight: inherit; }
 .brand span { color: var(--accent); }
+.brand-logo { width: 20px; height: 42px; display: block; }
 nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-weight: 600; }
 nav a:hover { color: var(--text); }
 .hero { text-align: center; padding: 48px 0 32px; }
