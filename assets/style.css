@@ -61,6 +61,7 @@ ul.features li { margin: 6px 0; }
 .table-scroll { overflow-x: auto; }
 footer { color: var(--muted); font-size: 14px; text-align: center; padding: 40px 0 30px; }
 footer a { color: var(--muted); margin: 0 8px; }
+footer .footer-logo { display: block; width: 44px; margin: 0 auto 14px; }
 @media (max-width: 520px) {
   .game { flex-direction: column; text-align: center; }
   nav a { margin: 0 12px 0 0; }
